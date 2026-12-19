@@ -56,3 +56,7 @@ The tests include 12 payments sent at the same moment. Removing the balance chec
 It is a demo. Customer accounts and refunds are not included, so anyone who can reach the API can create and read orders. The tests run on SQLite. The pretend provider keeps charges in memory, so they are lost on restart.
 
 MIT licence.
+
+---
+
+More of my work: [rania334.github.io/portfolio](https://rania334.github.io/portfolio/)
