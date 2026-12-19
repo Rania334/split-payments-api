@@ -1,0 +1,5 @@
+fastapi>=0.110
+sqlalchemy>=2.0
+uvicorn
+httpx
+pytest>=8
